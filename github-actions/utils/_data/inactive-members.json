@@ -1,24 +1,21 @@
 {
   "removedContributors": [
-    "vinc456",
-    "aadilahmed",
-    "varyad",
-    "abinetabate1",
-    "ibrahimouarrach3-tech",
-    "orinmukherjee2009"
-  ],
-  "notifiedContributors": [
     "mvill025",
     "edwlope",
-    "sushma110396",
-    "Abigail-Diaz",
+    "Abigail-Diaz"
+  ],
+  "notifiedContributors": [
+    "davidsan13",
+    "computarisis",
+    "aayush24rai",
+    "sofiatajide",
+    "lc1715",
     "nadiaspn0503",
-    "kimberlyvaldez07",
-    "anthla-dev"
+    "nathanjkim-codes"
   ],
   "nonTeamOpenIssue": {
-    "orinmukherjee2009": [
-      8722
+    "anthla-dev": [
+      8784
     ],
     "Patdabaker": [
       8528
@@ -38,24 +35,13 @@
     ],
     "kdaca19xx": [
       7971
-    ],
-    "aadilahmed": [
-      4980
     ]
   },
   "inactiveOpenIssue": {
     "nadiaspn0503": [
-      4262,
-      8472,
-      7952,
-      7679,
-      7673,
-      7672,
-      7670,
-      7667,
-      7666,
       7663,
-      7662
+      7679,
+      7666
     ]
   }
 }
