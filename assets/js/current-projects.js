@@ -514,18 +514,21 @@ function updateCategoryCounter(filterParams){
         const searchCount = (filterParams.Search || []).filter(term => term.trim() !== '').length;
         totalSelected += searchCount;
 
-        // Update each category counter – preserve existing behaviour of showing combined totals
-        //for(const [key] of container){
-          //document.querySelector(`#${key}`) && (document.querySelector(`#${key}`).innerHTML = ` (${totalSelected})`);
-
-          document.querySelectorAll('.number-of-checked-boxes').forEach(counter => {
+        // Update each category counter independently
+        document.querySelectorAll('.number-of-checked-boxes').forEach(counter => {
+            // Taking counts from individual categories and setting the values separately
             if (counter.id !== 'counter_total') {
-                counter.innerHTML = totalSelected > 0
-                    ? ` (${totalSelected})`
+                const categoryCount = container.reduce(
+                    (sum, [key, value]) =>
+                        key === counter.id ? sum + value : sum,
+                    0
+                );
+
+                counter.innerHTML = categoryCount > 0
+                    ? ` (${categoryCount})`
                     : '';
-                }
             }
-          );
+        });
       
         
 
